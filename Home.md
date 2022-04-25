@@ -19,6 +19,17 @@ Punten waar de site wel goed op scoort:
 - TBT (Total Blocking Time)
 - CLS (Cumulative Layout Shift)
 
-## 
+## Verbeteringen
+
+### FCP
+
+FCP meet hoe lang het duurt voor de browser om het eerste deel van de DOM content te renderen nadat een een gebruiker navigeert naar jou pagina. Images, non-white <canvas> elements, and SVGs worden gezien als DOM content.
+De volgende dingen kunnen gedaan worden om dit te verbeten:
+- Reduce unused CSS 
+
+  Verminder ongebruikte CSS om bytes te verminderen die worden consumed bij de network activity 
+
+- Eliminate render-blocking resources
+ 
 
 
